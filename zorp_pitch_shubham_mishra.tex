@@ -1,0 +1,240 @@
+\documentclass[12pt, a4paper]{article}
+
+% ── Fonts & Encoding ──
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{tgheros}                       % Helvetica-like sans-serif
+\renewcommand*\familydefault{\sfdefault}
+\usepackage{microtype}                     % Better letter spacing & line breaks
+
+% ── Layout ──
+\usepackage[
+  top=1.2in,
+  bottom=1.2in,
+  left=1.15in,
+  right=1.15in
+]{geometry}
+\usepackage{parskip}                       % Space between paragraphs, no indent
+\setlength{\parskip}{0.75em}
+
+% ── Graphics & Color ──
+\usepackage{graphicx}
+\usepackage[dvipsnames,svgnames,x11names]{xcolor}
+
+\definecolor{evCyan}{HTML}{00D4FF}
+\definecolor{evDark}{HTML}{1A1A2E}
+\definecolor{evRed}{HTML}{E63946}
+\definecolor{evGrey}{HTML}{555555}
+\definecolor{pullBg}{HTML}{F0F7FA}
+
+% ── Hyperlinks ──
+\usepackage[
+  colorlinks=true,
+  linkcolor=evDark,
+  urlcolor=evCyan
+]{hyperref}
+
+% ── Fancy headers ──
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancyhead[L]{\small\color{evGrey} ZORP --- Brand \& Mascot Guide}
+\fancyhead[R]{\small\color{evGrey} EV DOCTOR}
+\fancyfoot[C]{\small\color{evGrey}\thepage}
+
+% ── Section styling ──
+\usepackage{titlesec}
+\titleformat{\section}
+  {\Large\bfseries\color{evDark}}
+  {}
+  {0em}
+  {}
+  [\vspace{-0.4em}{\color{evCyan}\rule{\textwidth}{2pt}}]
+
+\titleformat{\subsection}
+  {\large\bfseries\color{evDark}}
+  {}
+  {0em}
+  {}
+
+% ── Pull-quote environment ──
+\usepackage{mdframed}
+\newmdenv[
+  backgroundcolor=pullBg,
+  linecolor=evCyan,
+  linewidth=3pt,
+  topline=false,
+  bottomline=false,
+  rightline=false,
+  innerleftmargin=14pt,
+  innerrightmargin=14pt,
+  innertopmargin=10pt,
+  innerbottommargin=10pt,
+  skipabove=1em,
+  skipbelow=1em
+]{pullquote}
+
+% ── Suppress default date ──
+\date{}
+
+% ══════════════════════════════════════════════════════════════
+%                      DOCUMENT START
+% ══════════════════════════════════════════════════════════════
+\begin{document}
+
+% ── Custom Title Page ──
+\thispagestyle{empty}
+\vspace*{4cm}
+
+\begin{center}
+  {\fontsize{42}{48}\selectfont\bfseries\color{evDark} ZORP}\\[0.6em]
+  {\fontsize{16}{20}\selectfont\color{evGrey} The Soul of \textbf{\color{evRed}EV DOCTOR}}\\[2.5em]
+  {\color{evCyan}\rule{0.4\textwidth}{2.5pt}}\\[2.5em]
+  {\large\color{evGrey} Brand Mascot \,|\, Character Guide \,|\, Campaign Story}
+\end{center}
+
+\vfill
+\begin{center}
+  {\small\color{evGrey} Confidential --- For Internal Review}
+\end{center}
+
+\newpage
+
+% ══════════════════════════════════════════════════════════════
+%                        THE PROBLEM
+% ══════════════════════════════════════════════════════════════
+
+\section{The Problem Nobody Talks About}
+
+Spend ten minutes inside any EV scooter repair shop in India.
+You'll see the same scene everywhere.
+
+A mechanic is sitting on the floor, surrounded by a mess of wires, half-stripped battery packs, and rusty tools. He's holding a multimeter to a cell, squinting at a flickering number, hoping it tells him something useful. His customer is standing outside, nervous, asking if her scooter is going to catch fire.
+
+He doesn't know. He's guessing.
+
+\begin{pullquote}
+\textit{``Every single day, thousands of mechanics across India are diagnosing lithium-ion battery packs the same way their grandfathers diagnosed lead-acid ones. And every single day, scooters are catching fire because of it.''}
+\end{pullquote}
+
+These mechanics aren't lazy. They're skilled. They're hardworking.
+They just don't have the right sidekick.
+
+That's the gap. And that's exactly where ZORP comes in.
+
+% ══════════════════════════════════════════════════════════════
+%                       MEET ZORP
+% ══════════════════════════════════════════════════════════════
+
+\section{Meet ZORP}
+
+I didn't set out to design a corporate mascot. I wanted to build something that a mechanic in Lucknow or a fleet manager in Bangalore could look at and instantly feel: \textit{``This thing understands my world.''}
+
+ZORP is the living, breathing personality of EV DOCTOR. He floats into a chaotic garage and quietly says, \textit{``Hey, relax. Give me 15 minutes.''} He's not flashy. He's not gimmicky. He's reliable, sharp, and always has your back.
+
+When a workshop owner buys EV DOCTOR, I don't want them to feel like they just unboxed a scanner. I want them to feel like they just hired their most brilliant technician.
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.55\textwidth]{assets/v2_ad01_origin_1782279917355.png}
+    \caption{The final ZORP design in an Indian EV workshop.}
+\end{figure}
+
+% ══════════════════════════════════════════════════════════════
+%                     ANATOMY
+% ══════════════════════════════════════════════════════════════
+
+\section{The Anatomy --- Every Detail Matters}
+
+I went through dozens of iterations to nail his look. Every single element has a reason behind it.
+
+\subsection{The Body}
+A sleek, matte black sphere. Not a cartoon animal. Not a human in a suit. He looks like a piece of premium diagnostic hardware that just woke up one morning and decided to help. When a mechanic sees ZORP, he sees something that belongs in his workshop, not in a children's cartoon.
+
+\subsection{The Eyes}
+Glowing cyan digital eyes on a dark LCD screen. This is where all his emotion lives. They soften into a warm smile when a scooter gets a clean bill of health. They narrow into a sharp squint when he's hunting a weak cell buried deep in a 72-cell pack. They flash red when he detects thermal runaway before it happens.
+
+\subsection{The Two Arms --- The Golden Rule}
+
+\begin{pullquote}
+\textbf{ZORP has exactly two arms. Always. No exceptions.}
+\end{pullquote}
+
+They aren't human hands. They are thick, heavy-duty black cables ending in chunky OBD-II diagnostic plugs. That's how ZORP shakes hands with a scooter --- by plugging in and reading the truth from the battery itself. The plug-hands are the single most important visual detail. They tell you, at a glance, exactly what this character does for a living.
+
+% ══════════════════════════════════════════════════════════════
+%                     THE CAMPAIGN STORY
+% ══════════════════════════════════════════════════════════════
+
+\section{The Campaign --- Stories That Sell}
+
+I didn't want to run ads that list features. Nobody reads spec sheets. What people remember are \textit{stories}. So I built a visual campaign where every single image tells a tiny, complete story about a mechanic's life getting better.
+
+Here are the four strongest narratives:
+
+\subsection{Story 1: The Transformation}
+
+This is the simplest and most powerful image in the entire campaign. On the left: a sweating mechanic on his knees, surrounded by smoke, sparks, and broken scooter parts. Pure chaos. On the right: the same mechanic, same garage --- but now it's clean, organized, and he's standing tall with a smile. ZORP floats above him like a quiet guardian.
+
+No headline needed. The image speaks for itself.
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.75\textwidth]{assets/v2_ad08_before_after_1782280064798.png}
+    \caption{Before and After. The whole pitch in one picture.}
+\end{figure}
+
+\subsection{Story 2: Buying Back Time}
+
+ZORP is already done. He's floating there with the completed diagnostic report in his plug-hand. Meanwhile, the mechanic next to him is still struggling to unlatch his heavy, rusted toolbox.
+
+The message hits instantly: \textit{``While you're still setting up, ZORP is already finished.''} For a workshop owner who charges per scooter, speed is revenue. This image tells them they can fix more scooters, make more money, and actually go home to their family on time.
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.75\textwidth]{assets/v2_ad02_speed_1782279930727.png}
+    \caption{15 minutes. Done.}
+\end{figure}
+
+\subsection{Story 3: The Trust Builder}
+
+This one is about the relationship between the mechanic and his customer. ZORP floats between them, projecting a glowing diagnostic report with green checkmarks. The mechanic is confident. The scooter owner is relieved.
+
+In a market where customers don't trust workshops and workshops can't prove their work, ZORP becomes the neutral, honest middleman. He gives the mechanic credibility. He gives the customer peace of mind. Everybody wins.
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.75\textwidth]{assets/v2_ad10_trust_1782280118786.png}
+    \caption{Transparency that turns first-time visitors into lifelong customers.}
+\end{figure}
+
+\subsection{Story 4: The Old Guard is Dead}
+
+I couldn't resist a bit of humor. ZORP is floating next to a cracked tombstone that reads \textbf{``RIP MULTIMETER.''} Around him, broken multimeters and rusty tools are scattered in the dirt. He's smirking.
+
+It's bold. It's cheeky. And it lands perfectly with the younger generation of mechanics who are ready to ditch the guesswork and embrace something smarter.
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.75\textwidth]{assets/v2_ad11_funeral_1782280130819.png}
+    \caption{A fond farewell to the era of guessing.}
+\end{figure}
+
+% ══════════════════════════════════════════════════════════════
+%                       GALLERY
+% ══════════════════════════════════════════════════════════════
+
+\section{Gallery --- Other Explorations}
+
+Not every concept made it to the final cut, but these explorations helped me understand who ZORP really is. They pushed his personality into different scenarios and proved that his design holds up everywhere --- from a detective scene to a busy revenue day.
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.46\textwidth]{assets/v2_ad04_detective_1782279988616.png}
+    \hfill
+    \includegraphics[width=0.46\textwidth]{assets/v2_ad05_revenue_1782280001795.png}
+    \caption{Left: Hunting down a rogue cell. Right: A busy, profitable day at the workshop.}
+\end{figure}
+
+\end{document}
